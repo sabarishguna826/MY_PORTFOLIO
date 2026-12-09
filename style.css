@@ -1,0 +1,206 @@
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212 !important;
+    color: white !important;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 70px 0;
+}
+
+/* HEADINGS AND TEXT */
+h1, h2, h3, h4, h5, h6, p, label, span {
+    color: white;
+}
+
+/* IMAGES */
+.image {
+    height: 250px;
+    margin-bottom: 30px;
+    border-radius: 50px;
+}
+
+.card-img-top {
+    height: 280px;
+    object-fit: cover;
+}
+
+/* CARDS */
+.card {
+    background-color: #212121;
+    color: white;
+    border: 1px solid #444;
+}
+
+.card .card-title {
+    color: white;
+}
+
+/* NAVBAR */
+nav.navbar {
+    background-color: #121212 !important;
+}
+
+nav.navbar a {
+    color: white !important;
+    transition: 0.3s ease;
+}
+
+nav.navbar a:hover {
+    color: #0d6efd !important;
+}
+
+/* BUTTONS */
+.btn {
+    color: #0d6efd;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0d6efd;
+    color: white !important;
+}
+
+/* PROFILE LINKS */
+.profile-link {
+    color: white !important;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.profile-link:hover {
+    color: #0d6efd !important;
+}
+
+.profile-link svg {
+    fill: currentColor;
+}
+
+/* SKILLS SECTION */
+#skills .skills-container {
+    width: 85%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+#skills h4 {
+    margin-bottom: 12px;
+}
+
+#skills .progress {
+    height: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    section {
+        padding: 50px 15px;
+    }
+
+    #skills .skills-container {
+        width: 95%;
+    }
+
+    .image {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .card-img-top {
+        height: 220px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    #skills h4 {
+        font-size: 18px;
+    }
+
+    #skills .progress {
+        height: 12px;
+    }
+}
+/* Internship and certificate buttons */
+.portfolio-btn {
+    color: white !important;
+    border: 2px solid #0d6efd !important;
+    background-color: transparent !important;
+    transition: 0.3s ease;
+}
+
+.portfolio-btn:hover {
+    color: white !important;
+    background-color: #0d6efd !important;
+}
+
+/* Achievement divider */
+
+/* Desktop and laptop */
+@media (min-width: 768px) {
+    #achievements .col-md-6:first-child {
+        border-right: 2px solid #444;
+    }
+}
+
+/* Mobile and smaller screens */
+@media (max-width: 767px) {
+    #achievements .col-md-6:first-child {
+        border-right: none;
+        border-bottom: 2px solid #444;
+        padding-bottom: 25px;
+        margin-bottom: 25px;
+    }
+}
+/* PROJECTS */
+
+.project-card {
+    background-color: #212121 !important;
+    color: white !important;
+    border: 1px solid #444;
+    transition: 0.3s ease;
+}
+
+.project-card .card-title {
+    color: #0d6efd !important;
+}
+
+.project-card .card-text {
+    color: white !important;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #0d6efd;
+    box-shadow: 0 5px 20px rgba(13, 110, 253, 0.2);
+}
+
+/* DARK ACHIEVEMENT CARDS */
+#achievements .card {
+    background-color: #212121 !important;
+    color: white !important;
+    border: 1px solid white !important;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+#achievements .card-title,
+#achievements .card-text {
+    color: white !important;
+}
+
+/* HOVER EFFECT */
+#achievements .card:hover {
+    transform: translateY(-8px);
+    border-color: #0d6efd !important;
+    box-shadow: 0 5px 20px rgba(13, 110, 253, 0.2);
+}
